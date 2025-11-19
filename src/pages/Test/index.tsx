@@ -19,9 +19,7 @@ const onFinishFailed: FormProps<FieldType>['onFinishFailed'] = (errorInfo) => {
 };
 
 const Page: React.FC = () => (
-  <div>
-
-       {otherConfig}
+  <div> 
   <Form
     name="basic"
     labelCol={{ span: 8 }}
